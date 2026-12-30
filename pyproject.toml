@@ -1,0 +1,57 @@
+[project]
+name = "ward-docs-rag"
+version = "0.1.0"
+description = "自治体の公開文書（PDF）を検索し、ページ番号つきの引用で答える RAG"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=2.25.0",
+    "fastapi>=0.170.4",
+    "langchain-anthropic>=1.9.3",
+    "langgraph>=1.3.6",
+    "numpy>=2.6.0",
+    "pypdfium2>=5.16.1",
+    "qdrant-client>=1.21.0",
+    "sentence-transformers>=6.3.0",
+    "sentencepiece>=0.2.3",
+    "sudachidict-core>=20261015",
+    "sudachipy>=0.7.0",
+    "torch>=2.16.0",
+    "uvicorn>=0.58.0",
+]
+
+[project.scripts]
+ward-docs-rag = "ward_docs_rag.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.13.14,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "httpx>=0.29.0",
+    "httpx2>=2.18.4",
+    "pytest>=9.2.0",
+    "ruff>=0.17.8",
+]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.ruff.lint.per-file-ignores]
+"src/ward_docs_rag/llm.py" = ["E501"] # 日本語の指示文は 1 行 1 項目のまま置く
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+# Linux（CI・Docker）では CPU 版の PyTorch を使い、CUDA の数 GB を避ける
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu", marker = "sys_platform == 'linux'" }]

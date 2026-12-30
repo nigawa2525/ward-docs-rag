@@ -1,0 +1,163 @@
+# 検索対象の文書台帳。PDF 本体は再配布せず、corpus/ に各自で置く（git 管理外）。
+# date は発行年月日（わかる桁まで）。ここにない PDF は取り込まない
+
+[[document]]
+file = "mp.pdf"
+title = "品川区まちづくりマスタープラン"
+date = "2023-03"
+publisher = "品川区"
+
+[[document]]
+file = "2026tousyoyosan_1.pdf"
+title = "令和8年度（2026年度）当初予算 款別予算の主な施策"
+date = "2026-02"
+publisher = "品川区"
+url = "https://www.city.shinagawa.tokyo.jp/_res/projects/default_project/_page_/001/005/654/2026tousyoyosan_1.pdf"
+
+[[document]]
+file = "2026tousyoyosan_3.pdf"
+title = "令和8年度（2026年度）品川区各会計予算・同説明書"
+date = "2026-02"
+publisher = "品川区"
+url = "https://www.city.shinagawa.tokyo.jp/_res/projects/default_project/_page_/001/005/654/2026tousyoyosan_3.pdf"
+
+[[document]]
+file = "2025tousyoyosan_2.pdf"
+title = "令和7年度（2025年度）当初予算 款別予算等の主な施策"
+date = "2025-02"
+publisher = "品川区"
+url = "https://www.city.shinagawa.tokyo.jp/_res/projects/default_project/_page_/001/005/655/2025tousyoyosan_2.pdf"
+
+[[document]]
+file = "2025tousyoyosan_4.pdf"
+title = "令和7年度（2025年度）品川区各会計予算 総則・歳入"
+date = "2025-02"
+publisher = "品川区"
+
+[[document]]
+file = "2025tousyoyosan_5.pdf"
+title = "令和7年度（2025年度）品川区各会計予算 説明書 歳出（議会費〜産業経済費）"
+date = "2025-02"
+publisher = "品川区"
+url = "https://www.city.shinagawa.tokyo.jp/_res/projects/default_project/_page_/001/005/655/2025tousyoyosan_5.pdf"
+
+[[document]]
+file = "2025tousyoyosan_6.pdf"
+title = "令和7年度（2025年度）品川区各会計予算 説明書 歳出（土木費〜）"
+date = "2025-02"
+publisher = "品川区"
+url = "https://www.city.shinagawa.tokyo.jp/_res/projects/default_project/_page_/001/005/655/2025tousyoyosan_6.pdf"
+
+[[document]]
+file = "20260126165915_1.pdf"
+title = "令和8年度（2026年度）当初予算 編成過程一覧（要求額）"
+date = "2026-01"
+publisher = "品川区"
+
+[[document]]
+file = "20260126165915_4.pdf"
+title = "令和8年度（2026年度）当初予算 編成過程一覧（要求額と予算案の比較）"
+date = "2026-01"
+publisher = "品川区"
+
+[[document]]
+file = "20240106175206_3.pdf"
+title = "令和7年度（2025年度）当初予算 編成過程一覧（要求額）"
+date = "2025-01"
+publisher = "品川区"
+
+[[document]]
+file = "20240106175206_4.pdf"
+title = "令和7年度（2025年度）当初予算 編成過程一覧（要求額と予算案の比較）"
+date = "2025-01"
+publisher = "品川区"
+
+[[document]]
+file = "2026.11.04ken03.pdf"
+title = "建設委員会資料 東五反田二丁目第4地区に関する都市計画案について"
+date = "2026-11-04"
+publisher = "品川区"
+url = "https://gikai.city.shinagawa.tokyo.jp/wp-content/themes/shinagawakugikai/pdf/2026.11.04ken03.pdf"
+
+[[document]]
+file = "2026.05.11ken02.pdf"
+title = "建設委員会資料 東五反田二丁目第4地区 再開発事業の近隣説明会の開催について"
+date = "2026-05-11"
+publisher = "品川区"
+url = "https://gikai.city.shinagawa.tokyo.jp/wp-content/themes/shinagawakugikai/pdf/2026.05.11ken02.pdf"
+
+[[document]]
+file = "2026.02.24ken03.pdf"
+title = "建設委員会資料 武蔵小山駅周辺における再開発の動きについて"
+date = "2026-02-24"
+publisher = "品川区"
+
+[[document]]
+file = "2026.02.24ken04.pdf"
+title = "建設委員会資料 目黒川航行マナー啓発活動の実施について"
+date = "2026-02-24"
+publisher = "品川区"
+
+[[document]]
+file = "2025.09.22ken04.pdf"
+title = "建設委員会資料 大崎駅東口第4地区に関する都市計画案について"
+date = "2025-09-22"
+publisher = "品川区"
+url = "https://gikai.city.shinagawa.tokyo.jp/wp-content/themes/shinagawakugikai/pdf/2025.09.22ken04.pdf"
+
+[[document]]
+file = "2021.02.24.ken02.pdf"
+title = "建設委員会資料 （仮称）東五反田二丁目計画 近隣説明会の開催について"
+date = "2021-02-24"
+publisher = "品川区"
+
+[[document]]
+file = "R01_0924_ke09.pdf"
+title = "建設委員会資料 東五反田二丁目第3地区再開発事業 近隣説明会の開催について"
+date = "2019-09-24"
+publisher = "品川区"
+
+[[document]]
+file = "pdf_26.pdf"
+title = "不燃化推進特定整備地区 整備プログラム 西品川一・二・三丁目地区"
+date = "2026-03"
+publisher = "品川区"
+
+[[document]]
+file = "kdoc61085.pdf"
+title = "事業評価委員会資料 補助第29号線（豊町六丁目〜二葉四丁目）"
+date = "2022-09-05"
+publisher = "東京都"
+
+[[document]]
+file = "k000067095.pdf"
+title = "再評価チェックリスト 放射第2号線（西五反田七丁目〜西中延一丁目）"
+date = "2022"
+publisher = "東京都"
+
+[[document]]
+file = "k000067097.pdf"
+title = "再評価チェックリスト 補助第29号線（二葉四丁目〜西大井五丁目）"
+date = "2022"
+publisher = "東京都"
+
+[[document]]
+file = "kushi_data_9_22.pdf"
+title = "市街地再開発事業の概要 東五反田二丁目第3地区"
+date = "2020-10"
+publisher = "東京都"
+url = "https://www.toshiseibi.metro.tokyo.lg.jp/bosai/pdf/kushi_data_9_22.pdf"
+
+[[document]]
+file = "c4af7ff9945db57b61f2012d3457b972.pdf"
+title = "東五反田二丁目第3地区第一種市街地再開発事業 権利変換計画認可について"
+date = "2023-02-06"
+publisher = "東急不動産株式会社"
+url = "https://www.tokyu-land.co.jp/news/assets/c4af7ff9945db57b61f2012d3457b972.pdf"
+
+[[document]]
+file = "140120260512524234.pdf"
+title = "中期計画目標設定のお知らせ（TOCビル）"
+date = "2026-05-12"
+publisher = "株式会社テーオーシー"
+url = "https://www2.jpx.co.jp/disc/88410/140120260512524234.pdf"

@@ -1,0 +1,48 @@
+{"id": "q01", "type": "fact", "question": "まちづくりの基本計画は、何年度から何年度までが対象ですか", "evidence": [{"file": "mp.pdf", "page": 14, "quote": "計画期間は"}], "answer": "2023（令和5）年度から2032（令和14）年度までの10年間"}
+{"id": "q02", "type": "fact", "question": "区の面積のうち道路が占める割合はどれくらいですか", "evidence": [{"file": "mp.pdf", "page": 60, "quote": "16.9%"}], "answer": "16.9%"}
+{"id": "q03", "type": "fact", "question": "大崎地区は、住民一人あたりの公園の広さがどのくらいですか", "evidence": [{"file": "mp.pdf", "page": 70, "quote": "0.52"}], "answer": "0.52㎡／人"}
+{"id": "q04", "type": "fact", "question": "区内のみどりの割合を、2031年にはどこまで増やす目標ですか", "evidence": [{"file": "mp.pdf", "page": 175, "quote": "21.7%"}], "answer": "21.7%"}
+{"id": "q05", "type": "fact", "question": "電柱をなくした区道の長さは、2029年度の目標で何kmですか", "evidence": [{"file": "mp.pdf", "page": 175, "quote": "24.2"}], "answer": "約24.2km"}
+{"id": "q06", "type": "fact", "question": "夜にライトアップされている橋はいくつありますか", "evidence": [{"file": "mp.pdf", "page": 78, "quote": "ヒカリの水辺プロジェクト"}], "answer": "13"}
+{"id": "q07", "type": "fact", "question": "せまい生活道路を広げる工事は、これまでに何か所行われましたか", "evidence": [{"file": "mp.pdf", "page": 52, "quote": "2,434"}], "answer": "2013〜2020年度に2,434箇所"}
+{"id": "q08", "type": "fact", "question": "建て替えのための助成を受けた住宅は、2020年度までに何戸ありますか", "evidence": [{"file": "mp.pdf", "page": 52, "quote": "706 戸"}], "answer": "1988〜2020年度に706戸"}
+{"id": "q09", "type": "fact", "question": "北品川駅のあたりで踏切をなくす工事は、いつ事業認可を受けましたか", "evidence": [{"file": "mp.pdf", "page": 110, "quote": "京急線連続立体交差事業"}], "answer": "2020（令和2）年度"}
+{"id": "q10", "type": "fact", "question": "目黒川で船のマナーを呼びかける活動は、2026年はいつありますか", "evidence": [{"file": "2026.02.24ken04.pdf", "page": 1, "quote": "3月 28 日"}], "answer": "2026年3月28日（土）・29日（日）"}
+{"id": "q11", "type": "fact", "question": "目黒川を船で通るとき、太鼓橋の手前で引き返したほうがよいのはなぜですか", "evidence": [{"file": "2026.02.24ken04.pdf", "page": 2, "quote": "太鼓橋"}, {"file": "2026.02.24ken04.pdf", "page": 3, "quote": "太鼓橋手前で"}], "answer": "太鼓橋の上流から急に川底がせり上がるため"}
+{"id": "q12", "type": "fact", "question": "武蔵小山パルム駅前地区の再開発組合は、いつ解散しましたか", "evidence": [{"file": "2026.02.24ken03.pdf", "page": 1, "quote": "市街地再開発組合解散"}], "answer": "令和6年5月"}
+{"id": "q13", "type": "fact", "question": "小山三丁目第1地区の再開発組合は、設立の認可をいつ受けましたか", "evidence": [{"file": "2026.02.24ken03.pdf", "page": 1, "quote": "市街地再開発組合設立認可"}], "answer": "令和7年11月"}
+{"id": "q14", "type": "fact", "question": "東五反田二丁目第4地区の再開発は、都市計画がいつ決まる予定ですか", "evidence": [{"file": "2026.11.04ken03.pdf", "page": 2, "quote": "令和9年3月頃"}], "answer": "地区計画と防火・準防火地域の変更が令和9年1月中旬、市街地再開発事業の決定が令和9年3月頃"}
+{"id": "q15", "type": "fact", "question": "東五反田二丁目第4地区の都市計画案の説明会は、どこで開かれますか", "evidence": [{"file": "2026.11.04ken03.pdf", "page": 1, "quote": "御殿山小学校"}], "answer": "御殿山小学校体育館（令和8年11月18日）"}
+{"id": "q16", "type": "fact", "question": "東五反田二丁目第4地区で、準備組合による近隣説明会の対象は何世帯でしたか", "evidence": [{"file": "2026.05.11ken02.pdf", "page": 1, "quote": "7,600世帯"}], "answer": "約7,600世帯"}
+{"id": "q17", "type": "fact", "question": "大崎駅東口第4地区の地区計画の原案には、意見書が何件出ましたか", "evidence": [{"file": "2025.09.22ken04.pdf", "page": 1, "quote": "20件"}], "answer": "20件"}
+{"id": "q18", "type": "fact", "question": "大崎駅東口第4地区の原案の説明会には、何人が参加しましたか", "evidence": [{"file": "2025.09.22ken04.pdf", "page": 1, "quote": "74名"}], "answer": "74名"}
+{"id": "q19", "type": "fact", "question": "2021年に東五反田二丁目で住民説明会を開いた事業者はどこですか", "evidence": [{"file": "2021.02.24.ken02.pdf", "page": 1, "quote": "住友不動産株式会社"}], "answer": "住友不動産株式会社"}
+{"id": "q20", "type": "fact", "question": "東五反田二丁目第3地区の住宅棟は何階建てで、高さは何mですか", "evidence": [{"file": "c4af7ff9945db57b61f2012d3457b972.pdf", "page": 2, "quote": "地上 39 階"}], "answer": "地上39階・地下1階、約150m"}
+{"id": "q21", "type": "fact", "question": "東五反田二丁目第3地区の権利変換計画は、いつ認可されましたか", "evidence": [{"file": "c4af7ff9945db57b61f2012d3457b972.pdf", "page": 1, "quote": "2023 年2月1日"}], "answer": "2023年2月1日"}
+{"id": "q22", "type": "fact", "question": "東五反田二丁目第3地区の再開発準備組合は、いつできましたか", "evidence": [{"file": "R01_0924_ke09.pdf", "page": 1, "quote": "平成28年"}], "answer": "平成28年3月"}
+{"id": "q23", "type": "fact", "question": "西品川一・二・三丁目は、燃えにくさの割合をいつまでに何%にする目標ですか", "evidence": [{"file": "pdf_26.pdf", "page": 2, "quote": "70%に引き上げる"}], "answer": "2030（令和12）年度までに54.6%から70%"}
+{"id": "q24", "type": "fact", "question": "西品川一・二・三丁目には、古い木造の建物が何棟ありますか", "evidence": [{"file": "pdf_26.pdf", "page": 2, "quote": "1,609 棟"}], "answer": "1,609棟（補助29号線区域と沿道30mを除く）"}
+{"id": "q25", "type": "fact", "question": "豊町六丁目から二葉四丁目までの補助29号線は、費用に対する効果がどれくらいと計算されていますか", "evidence": [{"file": "kdoc61085.pdf", "page": 10, "quote": "B/C =2.8"}], "answer": "B/C＝2.8"}
+{"id": "q26", "type": "fact", "question": "豊町六丁目から二葉四丁目までの補助29号線は、用地をどこまで取得できていますか", "evidence": [{"file": "kdoc61085.pdf", "page": 14, "quote": "39.7%"}], "answer": "39.7%（令和3年度末）"}
+{"id": "q27", "type": "fact", "question": "放射第2号線の西五反田から西中延までの工事区間は、何メートルですか", "evidence": [{"file": "k000067095.pdf", "page": 1, "quote": "1,255"}], "answer": "1,255m"}
+{"id": "q28", "type": "fact", "question": "TOCビルの建て替えは、いつ以降に延びましたか", "evidence": [{"file": "140120260512524234.pdf", "page": 1, "quote": "2036 年以降"}], "answer": "2036年以降"}
+{"id": "q29", "type": "fact", "question": "TOCビルの耐震補強工事は、2026年9月末にどこまで進む予定ですか", "evidence": [{"file": "140120260512524234.pdf", "page": 1, "quote": "97%"}], "answer": "97%"}
+{"id": "q30", "type": "year", "question": "令和8年度の、しながわ水族館の運営費はいくらですか", "evidence": [{"file": "2026tousyoyosan_1.pdf", "page": 25, "quote": "239,661"}, {"file": "2026tousyoyosan_3.pdf", "page": 183, "quote": "239,661"}, {"file": "20260126165915_4.pdf", "page": 14, "quote": "239,661"}], "answer": "239,661千円（約2億4,000万円）"}
+{"id": "q31", "type": "year", "question": "令和7年度の、しながわ水族館の運営費はいくらですか", "evidence": [{"file": "2025tousyoyosan_2.pdf", "page": 18, "quote": "280,466"}, {"file": "2025tousyoyosan_6.pdf", "page": 14, "quote": "280,466"}, {"file": "20240106175206_4.pdf", "page": 14, "quote": "280,466"}], "answer": "280,466千円（約2億8,000万円）"}
+{"id": "q32", "type": "year", "question": "2026年度に、電柱をなくす事業にはいくら使う予定ですか", "evidence": [{"file": "2026tousyoyosan_1.pdf", "page": 23, "quote": "354,700"}, {"file": "2026tousyoyosan_3.pdf", "page": 173, "quote": "354,700"}, {"file": "20260126165915_4.pdf", "page": 13, "quote": "354,700"}], "answer": "354,700千円"}
+{"id": "q33", "type": "year", "question": "2025年度に、電柱をなくす事業にはいくら使う予定でしたか", "evidence": [{"file": "2025tousyoyosan_2.pdf", "page": 17, "quote": "157,347"}, {"file": "2025tousyoyosan_6.pdf", "page": 4, "quote": "157,347"}, {"file": "20240106175206_4.pdf", "page": 12, "quote": "157,347"}], "answer": "157,347千円"}
+{"id": "q34", "type": "year", "question": "2026年度のプレイパークの運営費はいくらですか", "evidence": [{"file": "2026tousyoyosan_1.pdf", "page": 12, "quote": "41,975"}, {"file": "2026tousyoyosan_3.pdf", "page": 132, "quote": "41,975"}, {"file": "20260126165915_4.pdf", "page": 7, "quote": "41,975"}], "answer": "41,975千円"}
+{"id": "q35", "type": "year", "question": "2025年度に、放置自転車の対策にあてた予算はいくらですか", "evidence": [{"file": "2025tousyoyosan_2.pdf", "page": 17, "quote": "476,224"}], "answer": "476,224千円"}
+{"id": "q36", "type": "year", "question": "2026年度の予算で、帰宅困難者の対策にはいくらついていますか", "evidence": [{"file": "2026tousyoyosan_1.pdf", "page": 27, "quote": "68,260"}, {"file": "20260126165915_4.pdf", "page": 15, "quote": "68,260"}], "answer": "68,260千円"}
+{"id": "q37", "type": "reason", "question": "令和8年度の予算で、ヤングケアラー支援は要求より減りました。なぜですか", "evidence": [{"file": "20260126165915_4.pdf", "page": 7, "quote": "実態調査見送り"}], "answer": "実態調査を見送ったため（要求105,790千円→予算案57,909千円）"}
+{"id": "q38", "type": "reason", "question": "令和8年度に区は、生成AIをどの事業の予算で進めていますか", "evidence": [{"file": "2026tousyoyosan_1.pdf", "page": 1, "quote": "生成AIの活用推進"}], "answer": "ICT推進管理費（1,726,391千円）"}
+{"id": "q39", "type": "reason", "question": "区ができて80周年の記念には、どんなことに予算がついていますか", "evidence": [{"file": "2026tousyoyosan_1.pdf", "page": 2, "quote": "区制80周年記念事業"}, {"file": "2026tousyoyosan_3.pdf", "page": 99, "quote": "区制80周年記念事業"}], "answer": "記念イベント委託・商店街フラッグなど（10,224千円）"}
+{"id": "q40", "type": "reason", "question": "2026年度に、福祉の苦情を第三者が受ける仕組みを作る検討はありますか", "evidence": [{"file": "2026tousyoyosan_1.pdf", "page": 8, "quote": "福祉オンブズマン設置検討"}, {"file": "2026tousyoyosan_3.pdf", "page": 120, "quote": "福祉オンブズマン設置検討"}], "answer": "福祉オンブズマンの設置検討がある"}
+{"id": "q41", "type": "reason", "question": "2026年度に、AIで予約に合わせて走る乗り物の実験はありますか", "evidence": [{"file": "2026tousyoyosan_1.pdf", "page": 23, "quote": "AIオンデマンド交通"}, {"file": "2026tousyoyosan_3.pdf", "page": 170, "quote": "AIオンデマンド交通"}, {"file": "20260126165915_4.pdf", "page": 12, "quote": "AIオンデマンド交通"}], "answer": "AIオンデマンド交通の実証運行がある（地域交通検討経費）"}
+{"id": "q42", "type": "reason", "question": "収入の少ない世帯がエアコンを買うとき、2026年度に助成はありますか", "evidence": [{"file": "2026tousyoyosan_1.pdf", "page": 16, "quote": "エアコン購入費"}, {"file": "2026tousyoyosan_3.pdf", "page": 151, "quote": "エアコン購入費"}], "answer": "住民税非課税世帯エアコン購入費等助成事業がある"}
+{"id": "n01", "type": "unanswerable", "question": "電動キックボードの駐車場は区内に何か所ありますか", "evidence": [], "answer": null}
+{"id": "n02", "type": "unanswerable", "question": "令和10年度の一般会計の予算総額はいくらですか", "evidence": [], "answer": null}
+{"id": "n03", "type": "unanswerable", "question": "大崎図書館の開館時間は何時から何時までですか", "evidence": [], "answer": null}
+{"id": "n04", "type": "unanswerable", "question": "粗大ごみを出すとき、1点いくらかかりますか", "evidence": [], "answer": null}
+{"id": "n05", "type": "unanswerable", "question": "大井町駅から羽田空港まで、電車で何分かかりますか", "evidence": [], "answer": null}
+{"id": "n06", "type": "unanswerable", "question": "区内の保育園の待機児童は、2026年4月に何人でしたか", "evidence": [], "answer": null}
